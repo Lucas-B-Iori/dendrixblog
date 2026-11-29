@@ -131,7 +131,15 @@ export function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-4 border-t border-slate-850 text-slate-400">
             <p>© {new Date().getFullYear()} Dendrix CRM. Todos os direitos reservados.</p>
-            <p className="font-mono text-[11px]">dendrixcrm.com.br</p>
+            <nav aria-label="Documentos legais" className="flex items-center gap-4">
+              <Link href="/privacidade" className="hover:text-white transition-colors underline-offset-2 hover:underline">
+                Privacidade
+              </Link>
+              <Link href="/termos" className="hover:text-white transition-colors underline-offset-2 hover:underline">
+                Termos
+              </Link>
+              <p className="font-mono text-[11px]">dendrixcrm.com.br</p>
+            </nav>
           </div>
         </div>
       </div>
