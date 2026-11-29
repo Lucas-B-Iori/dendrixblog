@@ -17,7 +17,6 @@ const TODO_ITEMS = [
   "Razão social, CNPJ e endereço do controlador (a empresa dona do Dendrix).",
   "Nome do encarregado pelo tratamento de dados (DPO), se for alguém além do e-mail privacidade@dendrixcrm.com.br.",
   "Confirmar que privacidade@dendrixcrm.com.br existe e é lido.",
-  "Domínio definitivo do quiz de diagnóstico (hoje quiz-dendrix.vercel.app).",
   "Prazos de retenção: contatos comerciais (sugestão: 24 meses após o último contato) e retenção configurada no GA4.",
   "Se a demonstração é gravada (sugestão: não gravar; se gravar, avisar e pedir autorização no início).",
   "Revisão por advogado(a) de proteção de dados antes de publicar; data de vigência.",
@@ -48,7 +47,7 @@ export default function PrivacidadePage() {
           <li>No site dendrixcrm.com.br, incluindo o blog e as páginas de campanha (por exemplo, /mike).</li>
           <li>Na agenda de demonstração ou diagnóstico, feita pela Cal.com e embutida no site.</li>
           <li>
-            No quiz de diagnóstico do Dendrix (<Todo>domínio definitivo; hoje quiz-dendrix.vercel.app</Todo>).
+            No quiz de diagnóstico do Dendrix, em diagnostico.dendrixcrm.com.br.
           </li>
           <li>Nas conversas com o Dendrix pelo WhatsApp e na reunião de demonstração pelo Google Meet.</li>
         </ul>
